@@ -47,6 +47,6 @@ export const TARGET_HEADERS = ["area", "target_lvm", "target_edc", "target_kur",
 
 export const MARKER_COLORS: Record<MerchantStatus, string> = {
   "LVM Active": "#16A34A",
-  "LVM Inactive": "#F97316",
+  "LVM Inactive": "#e7e01b",
   "Non LVM": "#DC2626"
 };

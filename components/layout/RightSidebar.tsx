@@ -19,7 +19,7 @@ export function RightSidebar() {
             <Info className="h-5 w-5" />
           </div>
           <h2 className="mt-4 text-base font-black text-slate-950">Detail Panel</h2>
-          <p className="mt-2 text-sm leading-6 text-slate-600">Select a merchant marker or SASAR polygon to view detailed analytics.</p>
+          <p className="mt-2 text-sm leading-6 text-slate-600">Select a merchant marker or Area polygon to view detailed analytics.</p>
         </div>
       ) : null}
     </aside>

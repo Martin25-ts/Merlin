@@ -2,10 +2,10 @@ import { BarChart3, BookOpen, LayoutDashboard, MapPinned, UploadCloud } from "lu
 
 const menus = [
   { label: "Dashboard", icon: LayoutDashboard, active: true },
-  { label: "Ranking", icon: BarChart3 },
-  { label: "Area Analytics", icon: MapPinned },
-  { label: "Upload Data", icon: UploadCloud },
-  { label: "Panduan", icon: BookOpen }
+  // { label: "Ranking", icon: BarChart3 },
+  // { label: "Area Analytics", icon: MapPinned },
+  // { label: "Upload Data", icon: UploadCloud },
+  // { label: "Panduan", icon: BookOpen }
 ];
 
 export function AppSidebar() {
